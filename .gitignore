@@ -1,0 +1,41 @@
+# Environment & secrets
+.env
+.env.*
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env/
+.pytest_cache/
+coverage/
+
+# Logs
+*.log
+logs/
+
+# ML artifacts
+*.h5
+*.tflite
+ml/checkpoints/
+ml/runs/
+
+# SQLite / local data
+*.db
+data/sqlite/
+data/backups/
+
+# Firebase
+firebase_config.json
+.firebase/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
